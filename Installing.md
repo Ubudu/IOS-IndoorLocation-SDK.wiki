@@ -1,4 +1,4 @@
-## I. Adding the Ubudu SDK to a project.
+## Adding the Ubudu SDK to a project.
 
 ### Using CocoaPods
 
