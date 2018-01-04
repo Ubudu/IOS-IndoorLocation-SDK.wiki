@@ -1,4 +1,4 @@
-* [Home][home]
+* [Home](https://github.com/Ubudu/IOS-IndoorLocation-SDK/wiki)
 
 #### Basics
-* [Installing][installing]
+* [Installing](https://github.com/Ubudu/IOS-IndoorLocation-SDK/wiki/Installing)
