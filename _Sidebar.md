@@ -8,3 +8,4 @@
 
 #### Features
 * [Floor switching](https://github.com/Ubudu/IOS-IndoorLocation-SDK/wiki/Floors-switching)
+* [Modes of operation](https://github.com/Ubudu/IOS-IndoorLocation-SDK/wiki/Modes-of-operation)
